@@ -1,0 +1,19 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# 虚拟环境
+venv/
+.env
+
+# 数据库
+*.db
+
+# IDE
+.vscode/
+.idea/
+
+# 系统
+.DS_Store
